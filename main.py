@@ -9,11 +9,11 @@ import time
 load_dotenv()
 
 headers = {
-    "Authorization": getenv("DISCORD_TOKEN"),
+    "Authorization": f"Bot {getenv('DISCORD_TOKEN')}",
     "Content-Type": "application/json"
 }
 
-channel_id = "0000000000000000000"
+channel_id = "1420329629838741566"
 all_messages = []
 before = None
 
